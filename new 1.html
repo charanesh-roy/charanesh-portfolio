@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Gannamani Charanesh — Cybersecurity Portfolio</title>
+  <meta name="description" content="Portfolio of Gannamani Charanesh — Aspiring SOC Analyst / Penetration Tester" />
+  <link rel="icon" href="data:;base64,iVBORw0KGgo=">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#0f766e',
+            accent: '#7c3aed'
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+    .focus-ring:focus { outline: 3px solid rgba(124,58,237,0.22); outline-offset: 2px; }
+  </style>
+</head>
+<body class="bg-slate-900 text-slate-100 font-inter antialiased">
+
+  <!-- HEADER -->
+  <header class="sticky top-0 z-40 backdrop-blur bg-slate-900/60 border-b border-slate-800">
+    <div class="max-w-6xl mx-auto px-6 py-3 flex items-center justify-between">
+      <a href="#home" class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-md bg-gradient-to-br from-primary to-accent flex items-center justify-center font-bold text-white">GC</div>
+        <div class="hidden md:block">
+          <div class="text-sm font-semibold">Gannamani Charanesh</div>
+          <div class="text-xs text-slate-400">Aspiring SOC Analyst • Penetration Tester</div>
+        </div>
+      </a>
+      <nav class="hidden md:flex items-center gap-6 text-sm">
+        <a href="#projects" class="hover:text-white">Projects</a>
+        <a href="#skills" class="hover:text-white">Skills</a>
+        <a href="#about" class="hover:text-white">About</a>
+        <a href="#contact" class="hover:text-white">Contact</a>
+        <a href="CHARANESH_Cyber Security" class="px-3 py-1 rounded-md bg-primary text-white text-xs font-medium">Resume</a>
+      </nav>
+      <div class="md:hidden">
+        <button id="menuBtn" class="p-2 rounded-md focus-ring">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+    <div id="mobileNav" class="hidden md:hidden border-t border-slate-800">
+      <div class="px-6 py-4 flex flex-col gap-3">
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <main id="home" class="min-h-screen flex items-center">
+    <div class="max-w-6xl mx-auto px-6 py-20 grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+      <section class="space-y-6">
+        <h1 class="text-4xl md:text-5xl font-extrabold leading-tight">Hi — I'm <span class="text-primary">Gannamani Charanesh</span></h1>
+        <p class="text-slate-300 max-w-xl">Aspiring Cybersecurity professional with hands-on experience in network traffic analysis, malware detection, and penetration testing simulations. Comfortable with Python, Nmap, Wireshark, and SIEM tools like Splunk. Seeking roles as a SOC Analyst or Penetration Tester.</p>
+        <div class="flex gap-4 items-center">
+          <a href="#projects" class="inline-flex items-center gap-2 px-4 py-2 bg-primary text-white rounded-md shadow hover:scale-[1.02] transition">View Projects</a>
+          <a href="#contact" class="text-sm text-slate-300 hover:underline">Get in touch</a>
+        </div>
+        <div class="mt-6 flex flex-wrap gap-3">
+          <span class="text-xs text-slate-400">Available for:</span>
+          <span class="px-2 py-1 bg-slate-800 rounded text-sm">Internships</span>
+          <span class="px-2 py-1 bg-slate-800 rounded text-sm">Fresher roles</span>
+          <span class="px-2 py-1 bg-slate-800 rounded text-sm">Open-source</span>
+        </div>
+        <div class="mt-8 flex gap-4">
+          <a class="inline-flex items-center gap-2 text-sm text-slate-300 hover:text-white" href="https://github.com/charanesh-roy/charanesh-roy" target="_blank" rel="noopener">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.7.5.6 5.6.6 11.9c0 5 3.2 9.3 7.6 10.8.6.1.8-.2.8-.5v-2c-3.1.7-3.7-1.5-3.7-1.5-.5-1.2-1.2-1.5-1.2-1.5-1-.7.1-.7.1-.7 1.1.1 1.7 1.1 1.7 1.1 1 .1.8 1.9 1.9 2.6 2.4.2 4.9-1.4 6.4-3.8.2-.3.6-1.4 1.2-1.3.1 0 .6.5 1.6 1.7 0 0 .8 1.1 2.6 1.5v2c0 .3.2.6.8.5 4.4-1.5 7.6-5.8 7.6-10.8C23.4 5.6 18.3.5 12 .5z" /></svg> GitHub
+          </a>
+          <a class="inline-flex items-center gap-2 text-sm text-slate-300 hover:text-white" href="https://www.linkedin.com/in/gannamani-charanesh-57a6802a9" target="_blank" rel="noopener">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5C4.98 5 3.7 6.25 2 6.25S-.98 4.99-.98 3.5 0 1 2 1s2.98 1.5 2.98 2.5zM.5 24h4V7.25h-4V24zM7.5 24h4V15.5c0-1.1.02-2.52 1.54-2.52 1.5 0 1.6 1.36 1.6 2.6V24h4v-9.4c0-4.98-2.66-7.32-6.2-7.32-2.81 0-4.06 1.57-4.76 2.66h.05V7.25H7.5C7.6 8.35 7.5 24 7.5 24z" /></svg> LinkedIn
+          </a>
+          <a class="inline-flex items-center gap-2 text-sm text-slate-300 hover:text-white" href="https://tryhackme.com/p/hackj7988" target="_blank" rel="noopener">TryHackMe</a>
+        </div>
+      </section>
+
+      <aside class="relative">
+        <div class="absolute right-0 top-0 w-56 h-56 rounded-full bg-gradient-to-br from-primary to-accent opacity-10"></div>
+        <div class="relative p-6 rounded-2xl bg-slate-800 border border-slate-700">
+          <img src="IMG-1.jpg" alt="profile" class="w-28 h-28 rounded-full object-cover border-4 border-slate-900 shadow-xl">
+          <h3 class="mt-4 text-xl font-semibold">Gannamani Charanesh</h3>
+          <p class="text-sm text-slate-400">B.Tech Information Technology (2025) • CEH</p>
+          <div class="mt-4 grid grid-cols-2 gap-3">
+            <div class="p-3 bg-slate-900 rounded">
+              <div class="text-xs text-slate-400">Location</div>
+              <div class="font-semibold">Andhra Pradesh, India</div>
+            </div>
+            <div class="p-3 bg-slate-900 rounded">
+              <div class="text-xs text-slate-400">Email</div>
+              <div class="font-semibold">charanesh1281@gmail.com</div>
+            </div>
+          </div>
+          <a href="mailto:charanesh1281@gmail.com" class="mt-4 inline-block w-full text-center bg-accent text-white px-4 py-2 rounded hover:bg-purple-700 transition">Email Me Directly</a>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="py-16">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="text-2xl font-bold">Projects & Labs</h2>
+      <p class="text-slate-400 mt-2 max-w-2xl">Hands-on projects from network traffic analysis to VAPT labs demonstrating practical cybersecurity skills.</p>
+      <div class="mt-8 grid grid-cols-1 md:grid-cols-3 gap-6">
+        <article class="bg-slate-800 p-5 rounded-lg border border-slate-700 hover:scale-[1.03] transition">
+          <h3 class="font-semibold text-lg">Detect Suspicious Network Traffic</h3>
+          <p class="text-sm text-slate-400 mt-2">Analyzed DNS, HTTP, and TCP traffic with Wireshark. Built Python scripts to parse PCAPs and flag anomalies like port scans and data exfiltration. Detected 30+ suspicious events in test datasets.</p>
+          <div class="mt-3 flex gap-2 flex-wrap">
+            <span class="px-2 py-1 bg-primary text-white rounded">Wireshark</span>
+            <span class="px-2 py-1 bg-accent text-white rounded">Python</span>
+            <span class="px-2 py-1 bg-slate-700 rounded">PCAP parsing</span>
+          </div>
+        </article>
+        <article class="bg-slate-800 p-5 rounded-lg border border-slate-700 hover:scale-[1.03] transition">
+          <h3 class="font-semibold text-lg">VAPT Lab</h3>
+          <p class="text-sm text-slate-400 mt-2">Configured Kali Linux and Metasploitable. Performed reconnaissance, Nmap scanning, and exploitation using Metasploit. Documented findings and recommended mitigations.</p>
+          <div class="mt-3 flex gap-2 flex-wrap">
+            <span class="px-2 py-1 bg-primary text-white rounded">Kali Linux</span>
+            <span class="px-2 py-1 bg-accent text-white rounded">Nmap</span>
+            <span class="px-2 py-1 bg-slate-700 rounded">Metasploit</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="py-16 bg-slate-900 border-t border-slate-800">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="text-2xl font-bold">Skills & Tools</h2>
+      <p class="text-slate-400 mt-2">Technical and soft skills emphasized in my work and projects.</p>
+      <div class="mt-6 grid grid-cols-2 md:grid-cols-4 gap-4">
+        <div class="p-4 bg-slate-800 rounded hover:bg-primary transition">Python</div>
+        <div class="p-4 bg-slate-800 rounded hover:bg-primary transition">SQL</div>
+        <div class="p-4 bg-slate-800 rounded hover:bg-primary transition">Wireshark</div>
+        <div class="p-4 bg-slate-800 rounded hover:bg-primary transition">Nmap</div>
+        <div class="p-4 bg-slate-800 rounded hover:bg-primary transition">Splunk</div>
+        <div class="p-4 bg-slate-800 rounded hover:bg-primary transition">Metasploit</div>
+        <div class="p-4 bg-slate-800 rounded hover:bg-primary transition">Burp Suite</div>
+        <div class="p-4 bg-slate-800 rounded hover:bg-primary transition">Linux (Kali)</div>
+	    <div class="p-4 bg-slate-800 rounded hover:bg-primary transition">Owasp</div>
+		<div class="p-4 bg-slate-800 rounded hover:bg-primary transition">Hydra</div>
+	   <div class="p-4 bg-slate-800 rounded hover:bg-primary transition">John the ripper</div>
+	    <div class="p-4 bg-slate-800 rounded hover:bg-primary transition">XSS</div>
+	    <div class="p-4 bg-slate-800 rounded hover:bg-primary transition">Networking</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="py-16">
+    <div class="max-w-4xl mx-auto px-6">
+      <h2 class="text-2xl font-bold">About Me</h2>
+      <p class="mt-4 text-slate-300">B.Tech Information Technology graduate (2025) with hands-on experience in vulnerability assessment, penetration testing, network traffic analysis, and Python automation. Proficient in tools like Nmap, Metasploit, Burp Suite, Wireshark, and Splunk, with practical experience simulating attacks in lab environments and monitoring systems for security events. Seeking a role as a VAPT Analyst to identify, exploit, and report vulnerabilities, with a secondary interest in SOC Analyst roles to strengthen organizational security posture and respond to threats effectively.</p>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="py-16 bg-slate-900 border-t border-slate-800">
+    <div class="max-w-4xl mx-auto px-6">
+      <h2 class="text-2xl font-bold">Contact</h2>
+      <p class="text-slate-400 mt-2">Reach out to me for internships, fresher roles, or collaborations.</p>
+      <form class="mt-6 flex flex-col gap-4">
+        <input type="text" placeholder="Your Name" class="p-3 rounded bg-slate-800 border border-slate-700 focus:ring focus:ring-accent">
+        <input type="email" placeholder="Your Email" class="p-3 rounded bg-slate-800 border border-slate-700 focus:ring focus:ring-accent">
+        <textarea placeholder="Message" class="p-3 rounded bg-slate-800 border border-slate-700 focus:ring focus:ring-accent"></textarea>
+        <a href="mailto:charanesh1281@gmail.com" class="inline-block w-full text-center bg-primary text-white px-4 py-2 rounded hover:bg-teal-700 transition">Send Email</a>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="py-6 text-center text-slate-500 text-sm border-t border-slate-800">
+    © 2025 Gannamani Charanesh. All rights reserved.
+  </footer>
+
+  <script>
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileNav = document.getElementById('mobileNav');
+    menuBtn.addEventListener('click', () => {
+      mobileNav.classList.toggle('hidden');
+    });
+  </script>
+</body>
+</html>
